@@ -6,3 +6,4 @@ Or using yarn
 ```
 $ yarn add rms-sdk
 ```
+Next: [Getting Started](https://github.com/ghaowei08/rms-sdk/wiki/Getting-Started)
