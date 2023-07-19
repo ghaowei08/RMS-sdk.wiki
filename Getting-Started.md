@@ -13,3 +13,4 @@ const razerOnlineSdk = onlineInstance({ merchantId: '', verifyKey: "", secretKey
 // Offline SDK
 const razerOfflineSDK = offlineInstance({ storeId: '', applicationCode: "", secretKey: "", terminalId: '' })
 ```
+Next: [Usage](https://github.com/ghaowei08/rms-sdk/wiki/Usage)
