@@ -61,7 +61,7 @@ razerOnlineSdk.generateRefundNotifyKey({
 })
 ```
 
-## Offline
+## Offline Instance
 ### Pay by QR Code
 ```js
 await razerOfflineSDK.scanPay({
