@@ -2,5 +2,5 @@
 
 # Razer Merchant Service SDK WIKI
 * [Installation](https://github.com/ghaowei08/rms-sdk/wiki/Install)
-* Getting Started
+* [Getting Started](https://github.com/ghaowei08/rms-sdk/wiki/Getting-Started)
 
