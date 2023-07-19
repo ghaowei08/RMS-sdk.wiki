@@ -88,12 +88,6 @@ await razerOfflineSDK.inquire({
   referenceId: 'REFERENCE123',
 })
 ```
-### Inquiry - Check Status
-```js
-await razerOfflineSDK.inquire({
-  referenceId: 'REFERENCE123',
-})
-```
 ### Reversal - Void Payment Within Same Day
 ```js
 await razerOfflineSDK.reversal({
